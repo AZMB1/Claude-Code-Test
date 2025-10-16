@@ -1,0 +1,10 @@
+• Write and edit code across multiple files with intelligent context awareness
+• Debug applications by analyzing error messages and suggesting fixes
+• Refactor codebases to improve code quality, readability, and maintainability
+• Search through large projects to find specific functions, classes, or patterns
+• Generate new features and functionality based on requirements
+• Review code for bugs, security issues, and best practices
+• Execute terminal commands and manage development workflows
+• Create and manage git commits with descriptive messages
+• Run tests, analyze failures, and implement fixes
+• Explain complex code and provide documentation for existing projects

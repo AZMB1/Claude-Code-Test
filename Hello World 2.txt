@@ -1,0 +1,5 @@
+• Write and debug code across multiple programming languages and frameworks
+• Search and analyze large codebases to understand complex project structures
+• Automate development workflows including testing, building, and deployment
+• Refactor and optimize existing code for better performance and maintainability
+• Create git commits and manage version control operations efficiently
